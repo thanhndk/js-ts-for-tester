@@ -1,0 +1,18 @@
+{
+  "name": "js-ts-for-tester",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "info": "node bai-01-cai-dat/info.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.65.1",
+    "selenium-webdriver": "^4.54.0"
+  }
+}

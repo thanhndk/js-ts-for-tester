@@ -1,0 +1,12 @@
+const defaultUser = { email: 'admin@example.com', role: 'admin', profile: { language: 'en' } };
+const customer = { ...defaultUser,role: 'customer'};
+console.log(customer.role);
+const copy = structuredClone(defaultUser);
+copy.profile.language = 'vi';
+console.log(defaultUser.profile.language);
+const sameData = { role: 'admin' };
+console.log(sameData.role === 'admin');
+console.log(defaultUser.company?.name);
+const jsonString = JSON.stringify(defaultUser);
+const user = JSON.parse(jsonString);
+console.log(user.email);
